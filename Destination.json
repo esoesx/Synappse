@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "name": "Canada, Gananoque Islands",
+        "image": "public/Destination-image-1.webp",
+        "days": "7 Days",
+        "price": "$11000",
+        "location": "Canada",
+        "pere": "Far far away, behind the word mountain far from the countries.."
+    },
+    {
+        "id": 2,
+        "name": "France",
+        "image": "public/Destination-image-2.webp",
+        "days": "7 Days",
+        "price": "$15000",
+        "location": "France",
+        "pere": "Far far away, behind the word mountain far from the countries .."
+    },
+    {
+        "id": 3,
+        "name": "usa",
+        "image": "public/Destination-image-3.webp",
+        "days": "7 Days",
+        "price": "$19000",
+        "location": "New York",
+        "pere": "Far far away, behind the word mountain far from the countries .."
+    },
+    {
+        "id": 4,
+        "name": "Norway",
+        "image": "public/Destination-image-4.webp",
+        "days": "7 Days",
+        "price": "$19000",
+        "location": "Emirates",
+        "pere": "Far far away, behind the word mountain far from the countries .."
+    },
+    {
+        "id":5,
+        "name": "england ",
+        "image": "public/Destination-image-5.webp",
+        "days": "7 Days",
+        "price": "$35000",
+        "location": "London",
+        "pere": "Far far away, behind the word mountain far from the countries.."
+    },
+     {
+        "id":6,
+        "name": "england ",
+        "image": "public/Destination-image-6.webp",
+        "days": "7 Days",
+        "price": "$35000",
+        "location": "London",
+        "pere": "Far far away, behind the word mountain far from the countries.."
+    },
+     {
+        "id":7,
+        "name": "england ",
+        "image": "public/Destination-image-7.webp",
+        "days": "7 Days",
+        "price": "$35000",
+        "location": "London",
+        "pere": "Far far away, behind the word mountain far from the countries.."
+    },
+     {
+        "id":8,
+        "name": "england ",
+        "image": "public/Destination-image-8.webp",
+        "days": "7 Days",
+        "price": "$35000",
+        "location": "London",
+        "pere": "Far far away, behind the word mountain far from the countries.."
+    },
+     {
+        "id":9,
+        "name": "england ",
+        "image": "public/Destination-image-9.webp",
+        "days": "7 Days",
+        "price": "$35000",
+        "location": "London",
+        "pere": "Far far away, behind the word mountain far from the countries.."
+    },
+     {
+        "id":10,
+        "name": "england ",
+        "image": "public/Destination-image-10.webp",
+        "days": "7 Days",
+        "price": "$35000",
+        "location": "London",
+        "pere": "Far far away, behind the word mountain far from the countries.."
+    }
+]
